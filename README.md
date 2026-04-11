@@ -32,10 +32,6 @@ Testing (after successful build)
  .\build\Release\ign_tool.exe decompress test.ign test_out.md
  fc README.md test_out.md
 
-Automated test script
-
-I included `test.ps1` which automates the configure/build/test steps in a Developer Command Prompt. Run it from repo root in the x64 Developer Command Prompt.
-
 Troubleshooting
 
 - nvcc crashes (cudafe++ access violation): ensure you launched the x64 Developer Command Prompt and your CUDA version is compatible with VS2022.
