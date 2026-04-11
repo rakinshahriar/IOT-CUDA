@@ -42,7 +42,4 @@ Troubleshooting
 - Link errors referencing `___chkstk_ms` or other CRT helpers: make sure you use MSVC-built zstd import/static libs, or link the proper MSVC CRT libs when invoking nvcc.
 - Missing DLL at runtime (0xC0000135): copy `libzstd.dll` from your zstd `dll` directory to the exe folder or add the directory to PATH.
 
-If you'd like, I can:
-- Add a CMake target to bundle `libzstd.dll` into an installer directory.
-- Create a small CI script for GitHub Actions to build and test on Windows (requires runner with CUDA if nvCOMP is tested).
 
